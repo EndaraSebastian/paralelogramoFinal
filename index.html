@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Superficie de un Paralelogramo</title>
+
+  <!-- Carga estilos personalizados -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Librería de gráficos 3D -->
+  <script src="https://cdn.plot.ly/plotly-2.24.1.min.js"></script>
+
+  <!-- Librería para cálculos matemáticos (producto cruzado, norma, etc.) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.11.0/math.min.js"></script>
+</head>
+
+<!-- Corrección: solo un <body> -->
+<body onload="actualizarPlaceholders()">
+
+  <h2 class="titulo">Superficie de un Paralelogramo</h2>
+
+  <!-- Entradas para vectores -->
+  <div class="input-container">
+    <label for="tipoCoordenadas">Tipo de coordenadas:</label>
+    <select id="tipoCoordenadas" onchange="actualizarPlaceholders()">
+      <option value="cartesianas" selected>Cartesianas</option>
+      <option value="esfericas">Esféricas</option>
+    </select>
+
+    <label for="vectorA">Vector A:</label>
+    <input type="text" id="vectorA" placeholder="x, y, z">
+
+    <label for="vectorB">Vector B:</label>
+    <input type="text" id="vectorB" placeholder="x, y, z">
+  </div>
+
+  <!-- Botón para calcular y graficar -->
+  <button class="btn-calcular" onclick="graficar()">Calcular y Graficar</button>
+
+  <!-- Sección para mostrar los pasos del cálculo -->
+  <div id="proceso">
+    Ingresa los vectores A y B, que forman dos lados del paralelogramo.
+    La superficie se calcula usando el producto cruzado entre ellos:<br><br>
+    <strong style="display:block; text-align:center; font-size:18px;">S = |A × B|</strong><br>
+    La magnitud del vector resultante nos da la superficie del paralelogramo.
+  </div>
+
+  <!-- Contenedor para el gráfico 3D -->
+  <div id="plot"></div>
+  
+  <!-- Botones -->
+  <div class="checkbox-container">
+    <input type="checkbox" id="toggleNormal">
+    <label for="toggleNormal">Mostrar vector resultante (𝐚 × 𝐛)</label>
+    <label><input type="checkbox" id="toggleSuperficie" checked> Mostrar paralelogramo</label>
+  </div>
+
+  <!-- Corrección: quitado type="module" -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+/* Estilo general de la página: define fondo blanco, texto negro y tipografía legible */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: white;
+  color: black;
+  padding: 20px;
+}
+
+/* Estilo común para los inputs y botones: mejora visibilidad y separación */
+input,
+button {
+  margin: 5px 0;
+  padding: 6px;
+  font-size: 14px;
+}
+
+/* Estilo para el texto del procedimiento paso a paso (formato de consola) */
+pre {
+  background: #f8f8f8;             /* fondo gris muy claro */
+  padding: 10px;                   /* espacio interno */
+  border-left: 4px solid #466deb; /* barra azul a la izquierda */
+}
+
+/* Estilo del título principal "Superficie de un paralelogramo"*/
+.titulo {
+  font-size:  28px;
+  color: #466deb;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px #aaa;
+}
+
+/*Estilo del ingreso de vectores*/
+.input-container {
+  max-width: 400px;
+  margin: 0 auto 20px;
+  padding: 15px;
+  background: #81afeb3f;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.input-container label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.input-container input {
+  width: 100%;
+  padding: 8px 12px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+input::placeholder {
+  color: #999;
+  opacity: 0.6;     /* Más transparencia visual */
+  font-style: italic;
+}
+
+/*BOTON CALCULAR*/
+.btn-calcular {
+  display: block;           /* Hace que el botón ocupe todo el ancho disponible */
+  margin: 20px auto;  
+  background-color: #466deb;       /* Azul moderno */
+  color: white;                    /* Texto blanco */
+  padding: 10px 20px;              /* Espaciado interno */
+  border: none;                    /* Sin borde */
+  border-radius: 8px;              /* Bordes redondeados */
+  font-size: 16px;                 /* Tamaño de fuente */
+  font-weight: bold;
+  cursor: pointer;                 /* Cambia cursor al pasar */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+}
+
+/* Efecto hover (al pasar el mouse encima) */
+.btn-calcular:hover {
+  background-color: #422dfd;
+  transform: translateY(-3px);
+}
+
+
+
+/*PROCESO*/
+
+#proceso {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9fb;             /* gris suave */
+  padding: 20px 25px;
+  margin: 30px auto;
+  max-width: 1000px;
+  border-left: 5px solid #466deb;        /* línea lateral azul */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-size: 17px;
+  color: #2d2d2d;
+  line-height: 1.7;
+}
+/* Clase que se aplica cuando el input tiene contenido */
+
+
+
+
+
+/*GRAFICO*/
+#plot {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 24px 30px;
+  background-color: white;           /* Fondo blanco limpio */
+  border-radius: 12px;               /* Bordes suaves */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2); /* Sombra elegante */
+  border: 1px solid #e0e0e0;         /* Borde sutil */
+  height: 500px;                     /* Altura adecuada */
+}
+.checkbox-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  color: #333;
+}
+
+/*PARA CELULARES*/
